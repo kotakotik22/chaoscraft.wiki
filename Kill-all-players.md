@@ -1,0 +1,1 @@
+Yeah, it just kills all players lol
