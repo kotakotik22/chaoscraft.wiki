@@ -1,0 +1,1 @@
+Spawns 15 zombies on each player, there is a 50% chance of each each of them being a baby
