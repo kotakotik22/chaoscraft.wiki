@@ -1,5 +1,5 @@
 # ChaosCraft
-[[How to change the config]]
+* [[How to change the config]]
 
 ### Events
 * [[Actually real diamond]]
