@@ -1,0 +1,1 @@
+Gives you speed 50 for 20 seconds
