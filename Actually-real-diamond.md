@@ -1,1 +1,1 @@
-Gives you an actual diamond
+Gives every player an actual diamond
