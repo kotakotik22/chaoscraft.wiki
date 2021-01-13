@@ -1,1 +1,1 @@
-Spawns 15 charged creepers
+Spawns 15 charged creepers at every player
