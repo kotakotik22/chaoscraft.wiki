@@ -15,5 +15,5 @@
 * [[Ten hour mining session]]
 * [[Totally real diamonds]]
 * [[Water ceiling]]
-* [[I told you positive X, not negative!]]
+* [[I told you positive X, not negative]]
 * [[Zombie raid]]
