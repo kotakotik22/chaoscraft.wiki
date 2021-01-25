@@ -1,5 +1,6 @@
 # ChaosCraft
 * [[How to change the config]]
+* [[How to add custom events (with your own mod)]]
 
 ### Events
 * [[Actually real diamond]]
