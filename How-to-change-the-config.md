@@ -1,6 +1,7 @@
 # How to change the config
 
-Note: In the future you will be able to change this config just using a command
+Note: In the future you will be able to change this config just using a command. In version 1.2-BETA, you can change config easily using the ``/chaoscraft config (...)`` command
+
 
 Currently the config only allows you to change the seconds between events, and in the future will allow you to enable or disable any event.
 
