@@ -1,1 +1,0 @@
-Sets the block above you to lava

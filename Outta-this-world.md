@@ -1,1 +1,0 @@
-Teleports you to a random vanilla dimension
