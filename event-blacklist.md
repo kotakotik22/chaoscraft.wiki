@@ -3,3 +3,4 @@
 cant_stop_jumping
 flight
 deadly_sun
+tnt_rain
