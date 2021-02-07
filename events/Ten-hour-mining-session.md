@@ -7,7 +7,7 @@ Gives you 50 stacks of cobblestone, all of the cobblestone that doesn't fit into
 * How may stacks of cobblestone to give. Default: 50 (``stacksOfCobble``)
 
 ## Extra info
-* has extra config: false
+* has extra config: true
 * english name: Ten hour mining session
 * enabled by default: true
 * id: ten_hour_mining_session

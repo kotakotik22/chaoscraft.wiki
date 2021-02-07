@@ -4,7 +4,7 @@ Multiplies your X and Z by -1, so if they are positive, they turn negative and t
 
 
 ## Extra info
-* has extra config: true
+* has extra config: false
 * english name: I told you positive X, not negative!
 * enabled by default: true
 * id: wrong_coords

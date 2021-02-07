@@ -5,7 +5,7 @@ Spawns 15 charged creepers at every player
 * How many creepers to spawn. Default: 15 (``creepersToSpawn``)
 
 ## Extra info
-* has extra config: false
+* has extra config: true
 * english name: Charged attack!
 * enabled by default: true
 * id: charged_attack

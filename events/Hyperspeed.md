@@ -6,7 +6,7 @@ Gives you speed 50 for 20 seconds
 * The duration of the speed effect (in ticks, 1 sec = 20 ticks). Default: 400 (``duration``)
 
 ## Extra info
-* has extra config: false
+* has extra config: true
 * english name: Hyperspeed
 * enabled by default: true
 * id: hyperspeed

@@ -5,7 +5,7 @@ Teleports all players to Y 300
 * The Y level to teleport to. Default: 300 (``yLevel``)
 
 ## Extra info
-* has extra config: false
+* has extra config: true
 * english name: Teleport all players up
 * enabled by default: true
 * id: teleport_all_players_up

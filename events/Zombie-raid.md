@@ -6,7 +6,7 @@ Spawns 15 zombies on each player, there is a 50% chance of each each of them bei
 * Whether to spawn baby zombies. Default: true (``spawnBabyZombies``)
 
 ## Extra info
-* has extra config: false
+* has extra config: true
 * english name: Zombie raid!
 * enabled by default: true
 * id: zombie_raid
