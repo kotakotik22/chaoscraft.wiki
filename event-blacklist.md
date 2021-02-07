@@ -1,3 +1,4 @@
 // contains all of the events that should not be automatically added during datagen.
 
 cant_stop_jumping
+flight
