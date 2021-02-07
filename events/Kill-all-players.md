@@ -1,3 +1,7 @@
 Yeah, it just kills all players lol
 
-This event does not have config.
+## Extra info
+* has extra config: true
+* english name: Kill all players
+* enabled by default: false
+* id: kill_all_players

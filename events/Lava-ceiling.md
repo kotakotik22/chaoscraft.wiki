@@ -1,3 +1,7 @@
 Sets the block above you to lava
 
-This event does not have config.
+## Extra info
+* has extra config: true
+* english name: Lava ceiling
+* enabled by default: true
+* id: lava_ceiling
