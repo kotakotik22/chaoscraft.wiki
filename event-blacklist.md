@@ -5,3 +5,7 @@ flight
 deadly_sun
 tnt_rain
 cant_breathe
+stun
+manhunt
+bonk
+bonk_bat
