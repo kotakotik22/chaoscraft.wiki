@@ -1,3 +1,3 @@
 A sword that automatically gets the knockback 4 effect. It has the hit speed of an axe and the durability of a wooden sword
 
-![image of the bat](https://prnt.sc/yqx32i)
+<img src="https://raw.githubusercontent.com/kotakotik22/chaoscraft/master/src/main/resources/assets/chaoscraft/textures/item/bonk_bat.png" width="50px">
