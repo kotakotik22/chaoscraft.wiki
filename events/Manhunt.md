@@ -6,7 +6,7 @@ Spawns 4 zombies in iron armor with speed 1 around the players
 * The radius in which the zombies spawn. Default: 10 (``area``)
 
 ## Credits
-* https://www.youtube.com/channel/UCwUc0K8jbiUu-Q0OjwoCUpQ
+* [Husker](https://www.youtube.com/channel/UCwUc0K8jbiUu-Q0OjwoCUpQ)
 
 ## Extra info
 * has extra config: true

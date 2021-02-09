@@ -6,7 +6,7 @@ Gives you slowness 10 for 5 seconds
 * The duration of the slowness effect (in ticks, 1 sec = 20 ticks). Default: 100 (``duration``)
 
 ## Credits
-* https://www.youtube.com/channel/UCwUc0K8jbiUu-Q0OjwoCUpQ
+* [Husker](https://www.youtube.com/channel/UCwUc0K8jbiUu-Q0OjwoCUpQ)
 
 ## Extra info
 * has extra config: true

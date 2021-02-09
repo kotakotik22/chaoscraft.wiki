@@ -3,7 +3,7 @@ If there is no block above you, you get hurt
 This is a [[Temporary event]], and it lasts 20 seconds
 
 ## Credits
-* https://www.youtube.com/channel/UCe_o7-f-GNiFoY9CfepYTXQ
+* [_Physically](https://www.youtube.com/channel/UCe_o7-f-GNiFoY9CfepYTXQ)
 
 ## Extra info
 * has extra config: false

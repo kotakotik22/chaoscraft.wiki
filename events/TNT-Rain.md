@@ -6,7 +6,7 @@ Spawns 15 TNT in random positions near players
 * At what Y level to spawn the TNT's at. Default: 50 (``YToAdd``)
 
 ## Credits
-* https://www.youtube.com/channel/UCwUc0K8jbiUu-Q0OjwoCUpQ
+* [Husker](https://www.youtube.com/channel/UCwUc0K8jbiUu-Q0OjwoCUpQ)
 
 ## Extra info
 * has extra config: true
